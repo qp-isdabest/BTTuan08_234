@@ -1,6 +1,5 @@
 package vn.iotstar.entity;
 
-import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.*;
 import org.springframework.format.annotation.DateTimeFormat;
 import java.io.Serializable;
@@ -40,7 +39,6 @@ public class Product implements Serializable {
     @Column(nullable = false)
     private short status;
 
-    @JsonIgnore
     @ManyToOne
     @JoinColumn(name = "categoryId")
     private Category category;
